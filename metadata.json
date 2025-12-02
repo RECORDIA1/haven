@@ -1,0 +1,8 @@
+{
+  "name": "Haven",
+  "description": "A minimalist, bilingual roommate and rental finder for Montreal with AI-powered profile assistance.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
